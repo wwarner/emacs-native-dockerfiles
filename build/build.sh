@@ -42,7 +42,6 @@ RUN apt-get update -y && \
     curl \
     emacs-nox \
     fzf \
-    gcc-12 \
     git \
     libvterm-dev \
     ripgrep \
