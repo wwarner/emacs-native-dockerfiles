@@ -1,7 +1,8 @@
 # Copyright 2024 William Warner
 # SPDX-License-Identifier: GPL-3.0-only
 
-RUN curl -fsSL https://deb.nodesource.com/setup_lts.x | bash -
+# Node 24 avoids npm cache failures under amd64 emulation.
+RUN curl -fsSL https://deb.nodesource.com/setup_24.x | bash -
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && \
     apt-get install -y \
