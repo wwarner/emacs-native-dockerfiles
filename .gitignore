@@ -4,3 +4,4 @@
 !*/.emacs.d/init.el
 !*/.emacs.d/init.d
 .Dockerfile*
+/emacs-native/Dockerfile

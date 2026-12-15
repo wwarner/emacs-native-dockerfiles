@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
 RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | \
-    sh -s -- -y --default-toolchain 1.93.0 -c rust-analyzer
+    sh -s -- -y --default-toolchain 1.100.1 -c rust-analyzer
 ENV PATH=/root/.cargo/bin:$PATH
 
 COPY modes/rs/.emacs.d .emacs.d

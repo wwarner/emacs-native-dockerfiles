@@ -11,7 +11,11 @@
 
 (when (or (not (treesit-language-available-p 'yaml))
           noninteractive)
-  (treesit-install-language-grammar 'yaml))
+  (progn
+  (add-to-list 'treesit-language-source-alist
+               '(yaml "https://github.com/ikatyang/tree-sitter-yaml"))
+  (treesit-install-language-grammar 'yaml)))
+
 
 (add-to-list 'auto-mode-alist '("\\.yaml\\'" . yaml-ts-mode))
 (add-to-list 'auto-mode-alist '("\\.yml\\'" . yaml-ts-mode))
